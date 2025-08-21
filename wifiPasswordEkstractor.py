@@ -16,3 +16,6 @@ def getWifiFilesName():
         
 def testing1():
     print()
+    
+def testing2():
+    print()
