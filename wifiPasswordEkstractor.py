@@ -14,3 +14,5 @@ def getWifiFilesName():
             output.append(data[i])
     return output
         
+def testing1():
+    print()
